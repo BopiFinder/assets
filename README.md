@@ -1,2 +1,1 @@
-# assets
-Bopifinder! Assets
+# Bopifinder! Assets
